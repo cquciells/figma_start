@@ -462,6 +462,169 @@ main {
     padding-top: 12px;
 }
 
+
+.expected {
+    margin: 0 2%;
+}
+.expected-content {
+    display: flex;
+    flex-direction: row;
+    margin-right: 5%;
+}
+.ecol-1 {
+    background-color: rgb(253, 253, 253);
+    border: 1px solid #B1B1B1;
+    flex: 4;
+    border-radius: 15px;
+    margin-right: 10px;
+}
+
+.ecol-1 p{
+    margin-left: 10%;
+}
+
+.ecol-1 svg{
+    float: right;
+    margin: 30px 30px 0 0;
+}
+
+.ecol-1 img {
+    width: 70%;
+    margin: 5% 0 10% 15%;
+}
+
+.ecol-1-text {
+    font-size: .95vw;
+    margin: 0 10%;
+    width: 75%;
+}
+
+.ecol-1 s {
+    margin-left: 10%;
+    margin-top: 20px;
+    color: #9c9c9c;
+    display: block;
+}
+
+.ecol-1 span {
+    font-size: 1.5vw;
+    margin-left: 10%;
+    margin-bottom: 25px;
+    color: #ff1616;
+    display: block;
+}
+
+.ecol-2-2 span {
+    font-size: .8vw;
+    margin-left: 10%;
+    margin-bottom: 15px;
+    color: #ec1515;
+    display: block;
+}
+
+.ecol-2-1 span {
+    font-size: .8vw;
+    margin-left: 10%;
+    margin-bottom: 15px;
+    color: #000000;
+    display: block;
+}
+
+.ecol-2 s {
+    margin-left: 10%;
+    margin-top: 10px;
+    color: #9c9c9c;
+    display: block;
+}
+
+.ecol-2 p {
+    font-size: .6vw;
+    margin: 0 10%;
+    width: 75%;
+}
+
+.ecol-2 {
+    flex: 2;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.ecol-2-1, .ecol-2-2{
+    background-color: rgb(253, 253, 253);
+    border: 1px solid #B1B1B1;
+    flex: 1;
+    border-radius: 15px;
+    position: relative;
+}
+.ecol-2 svg {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+}
+
+.ecol-2-2 img {
+    margin: 20px 30%;
+    width: 35%;
+}
+
+.ecol-2-1 img {
+    margin: 5% 21%;
+    width: 53%;
+}
+
+.ecol-3-1 span {
+    font-size: .7vw;
+    margin-left: 10%;
+    margin-bottom: 15px;
+    color: #000000;
+    display: block;
+}
+
+.ecol-3 s {
+    margin-left: 10%;
+    margin-top: 10px;
+    color: #9c9c9c;
+    display: block;
+}
+
+.ecol-3 p {
+    font-size: .6vw;
+    margin: 0 10%;
+    width: 75%;
+}
+
+.ecol-3 {
+    flex: 2;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    margin-left: 1%;
+}
+
+.ecol-3-1, .ecol-3-2{
+    background-color: rgb(253, 253, 253);
+    border: 1px solid #B1B1B1;
+    flex: 1;
+    border-radius: 15px;
+    position: relative;
+}
+.ecol-3 svg {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+}
+
+.ecol-3-2 img {
+    margin: 20px 32%;
+    width: 35%;
+}
+
+.ecol-3-1 img {
+    margin: 5px 28%;
+    width: 40%;
+}
+
 .searching-now {
     margin: 0 2%;
 }
